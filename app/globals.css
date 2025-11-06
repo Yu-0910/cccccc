@@ -130,6 +130,34 @@
   }
 }
 
+@layer utilities {
+  .font-bebas {
+    font-family: var(--font-bebas), "Bebas Neue", sans-serif;
+    letter-spacing: 0.12em;
+  }
+
+  .font-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #ffff44 rgba(255, 255, 255, 0.08);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #ffff44;
+  }
+}
+
 /* Player detail page styles */
 @layer components {
   /* Team color vertical bars (6px) */
