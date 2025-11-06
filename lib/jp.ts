@@ -1,1 +1,2 @@
-﻿export const jp = (...codes: number[]) => String.fromCodePoint(...codes)\n
+﻿export const jp = (...codes: number[]) => String.fromCodePoint(...codes);
+
